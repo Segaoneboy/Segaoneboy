@@ -70,7 +70,7 @@ Bachelor in Computer Science and Engineering
 
 ### 📫 Contact
 
-- ✉️ Email: s4666868@gmail.com  
+- ✉️ Email: peresypkinwork@gmail.com  
 - 💬 Telegram: [@sega_oneboy](https://t.me/sega_oneboy)  
 
 
