@@ -1,134 +1,88 @@
-<h1 align="center">Sergey Peressypkin</h1>
+<h1>Сергей Пересыпкин</h1>
 
-<p align="center">
-  <b>Fullstack developer</b> — React · Next.js · TypeScript · Node.js · PostgreSQL
-</p>
+**Fullstack-разработчик.** Делаю веб-продукты целиком: интерфейс на React и Next.js,
+сервер на Node.js, база на PostgreSQL. Не «фронтенд и немного бэкенда» — обе половины
+одного продукта, с тестами и деплоем.
 
-<p align="center">
-  <a href="https://segaoneboy.github.io/sergeyPeressypkin/"><img alt="Portfolio" src="https://img.shields.io/badge/portfolio-live-111?style=flat-square"></a>
-  <a href="https://t.me/sega_oneboy"><img alt="Telegram" src="https://img.shields.io/badge/telegram-@sega__oneboy-26A5E4?style=flat-square&logo=telegram&logoColor=white"></a>
-  <a href="mailto:peresypkinwork@gmail.com"><img alt="Email" src="https://img.shields.io/badge/email-peresypkinwork@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white"></a>
-  <img alt="Open to work" src="https://img.shields.io/badge/open_to-freelance_%26_remote_jobs-2ea44f?style=flat-square">
-  <img alt="Timezone" src="https://img.shields.io/badge/timezone-UTC%2B7-informational?style=flat-square">
-</p>
-
-I build web products end to end: the interface on React/Next.js and the API, database and auth behind it
-on Node.js and PostgreSQL. Not "frontend plus a bit of backend" — I've shipped both halves of the same
-product, with tests, CI and deploys.
-
-Every project below has a live demo you can open without registering.
+`открыт к фрилансу и удалённой работе` · `UTC+7` · [сайт](https://segaoneboy.github.io/sergeyPeressypkin/) · [telegram](https://t.me/sega_oneboy) · [почта](mailto:peresypkinwork@gmail.com)
 
 ---
 
-## Selected work
+### Сейчас
 
-### SolV — RWA voucher infrastructure on Solana
+Беру задачи на сайты и веб-приложения: лендинг с оплатой, личный кабинет, дашборд с фильтрами
+или API под уже готовый интерфейс. Параллельно учусь в НГТУ на «Информатике и вычислительной технике».
 
-<img src="assets/solv.png" width="780" alt="SolV landing page" />
+### Работы
 
-Programmable vouchers, tickets and service credits as on-chain assets: an Anchor program plus a Next.js
-client, built for the Solana national hackathon.
+<table>
+<tr>
+<td width="50%">
+<a href="https://solv-taupe.vercel.app"><img src="assets/solv.webp" alt="SolV — dApp на Solana"></a>
+<b>SolV</b> — подарочные сертификаты на Solana<br>
+<sub>Anchor · Rust · Next.js · CI</sub>
+</td>
+<td width="50%">
+<a href="https://runforge-ochre.vercel.app"><img src="assets/runforge.webp" alt="Runforge — дашборд запусков AI-агентов"></a>
+<b>Runforge</b> — дашборд запусков AI-агентов<br>
+<sub>React 19 · TypeScript · Vitest</sub>
+</td>
+</tr>
+<tr>
+<td width="50%">
+<a href="https://cllario-front.vercel.app"><img src="assets/cllario.webp" alt="Cllario — AI-платформа планов развития"></a>
+<b>Cllario</b> — AI-платформа планов развития<br>
+<sub>Next.js · Express · Prisma · JWT</sub>
+</td>
+<td width="50%">
+<a href="https://dashlyt-frontend.vercel.app"><img src="assets/dashlyt.webp" alt="DashLyt — аналитика для проектных команд"></a>
+<b>DashLyt</b> — аналитика для проектных команд<br>
+<sub>Next.js · Express · Chart.js · тимлид</sub>
+</td>
+</tr>
+</table>
 
-- **On-chain:** Rust + Anchor — a PDA per voucher, an escrow vault, and atomic burn-to-redeem that
-  prevents double spending; Anchor/TS integration tests
-- **Client:** Next.js + `@solana/web3.js`, Privy embedded wallets (email/Google login, no seed phrase)
-- **Process:** GitHub Actions on every push, CI green, program deployed to devnet, documented
-  architecture and roadmap
+Под каждым проектом — живое демо, которое можно открыть без регистрации.
 
-[Live demo](https://solv-taupe.vercel.app) · [Code](https://github.com/Segaoneboy/SolV)
+### Что умею
 
----
+| Слой | Технологии |
+|---|---|
+| Интерфейс | TypeScript · React 19 · Next.js (App Router) · Tailwind CSS · Zustand · TanStack Query |
+| Сервер | Node.js · Express · Prisma · PostgreSQL · MongoDB · JWT (access + refresh) · REST |
+| Качество | Vitest · React Testing Library · ESLint · GitHub Actions · conventional commits |
+| Запуск | Docker · Vercel · Git · Linux · домен, аналитика, приём заявок в Telegram |
+| Отдельно | Solana: Anchor, Rust, `@solana/web3.js`, Privy |
 
-### Cllario — AI platform for personal development plans
+### Как работаю
 
-A fullstack product: employees take an assessment, Gemini turns the answers into an adaptive
-development plan, and the dashboard shows it back per role.
+1. **Читаю задачу, потом оцениваю.** Сначала вопросы по ТЗ, затем фиксированная цена и срок.
+2. **Показываю прогресс.** Работающая версия каждые 1–2 дня, а не «почти готово» в день сдачи.
+3. **Сдаю с инфраструктурой.** Деплой, README, `.env.example`, гарантия 14 дней на свои ошибки.
 
-- **API:** Express 5, Prisma, PostgreSQL — JWT access/refresh tokens in httpOnly cookies, bcrypt,
-  Gemini integration, plan versions stored as structured JSON
-- **Frontend:** Next.js App Router, Tailwind CSS, TanStack Query, Zustand, react-hook-form,
-  role-aware dashboards (employee / team lead / HR) and an admin area
-- **Also:** the browser talks to the API through a Next route proxy (no CORS, no tokens in JS),
-  Jest + React Testing Library on the client
+### Образование и языки
 
-[Live demo](https://cllario-front.vercel.app) · [Frontend](https://github.com/Segaoneboy/cllario-front) · [API](https://github.com/Segaoneboy/cllario-back)
-
----
-
-### Runforge — dashboard for AI agent runs
-
-<img src="assets/runforge.png" width="780" alt="Runforge runs dashboard" />
-
-An operations screen where filters, search and sorting live in the URL, so an filtered view can be
-shared as a link. Details drawer with terminal-style logs, keyboard navigation, and all four UI states
-handled on purpose: loading, empty, error, filled.
-
-- **Stack:** React 19, TypeScript, Vite, Tailwind CSS v4
-- **Tested:** 6 integration scenarios in Vitest + React Testing Library
-- **Repository:** private — the live demo is public
-
-[Live demo](https://runforge-ochre.vercel.app) · Code available on request
-
----
-
-## More
-
-**DashLyt** — analytics dashboards for project teams. Team of two, I was team lead and backend:
-access/refresh auth, RBAC, analytics endpoints, Chart.js.
-[Code](https://github.com/Segaoneboy/dashlyt-frontend)
-
-**Noteboard** — fullstack notes app: Express API with JWT refresh tokens, page-based pagination and
-image upload to Supabase Storage, Next.js client with infinite scroll.
-[Code](https://github.com/Segaoneboy/noteboard) · [API](https://github.com/Segaoneboy/noteboard-server)
+НГТУ, «Информатика и вычислительная техника», 2025–2029.
+Русский — родной, английский — B1 (читаю документацию и переписку, работаю над разговорным).
 
 ---
 
-## Stack
-
-**Frontend** — TypeScript, React 19, Next.js (App Router), Tailwind CSS, Framer Motion, Zustand,
-TanStack Query, Vite
-**Backend** — Node.js, Express 5, Prisma, PostgreSQL, MongoDB, JWT (access/refresh), REST, WebSocket
-**Testing & quality** — Vitest, React Testing Library, Jest, Postman, ESLint, conventional commits
-**DevOps** — Git, GitHub Actions, Docker, Vercel, Linux
-**Also** — Solana (Anchor, Rust, `@solana/web3.js`), Privy, Supabase, Figma
-
----
-
-## How I work
-
-- **Fixed scope, fixed price.** I estimate after reading the task, not on the first message.
-- **Tests where they pay off.** Business logic and critical flows get tests; I don't chase 100% coverage.
-- **Small commits, visible progress.** You follow the work in the history, not only at the end.
-- **Shipped means deployed.** Live URL, README, `.env.example` and a short walkthrough.
-
----
-
-## Education
-
-**Novosibirsk State Technical University (NSTU)** — Computer Science and Engineering, 2025–2029
-Track: trusted system and application software.
-
----
-
-## Contact
-
-- Email — **peresypkinwork@gmail.com**
-- Telegram — [@sega_oneboy](https://t.me/sega_oneboy)
-- Portfolio — [segaoneboy.github.io/sergeyPeressypkin](https://segaoneboy.github.io/sergeyPeressypkin/)
-- LinkedIn — [sergey-peressypkin](https://www.linkedin.com/in/sergey-peressypkin-97b0332b4)
-
-<sub>Русский — родной · English — B1, активно практикую · Открыт к фриланс-задачам и удалённой работе, UTC+7</sub>
+<sub>Проекты, у которых репозиторий закрыт (клиентские, тестовые задания или незаконченные эксперименты),
+доступны по запросу — напишите в Telegram.</sub>
 
 <details>
-<summary>По-русски</summary>
+<summary>English</summary>
 
-Fullstack-разработчик. Делаю веб-продукты целиком: интерфейс на React и Next.js, серверную часть
-на Node.js, базу на PostgreSQL. Из последнего — платформа с генерацией планов через Gemini
-(Express + Prisma + JWT + Next.js) и dApp на Solana с программой на Anchor.
+**Fullstack developer.** I build web products end to end: React/Next.js on the front,
+Node.js and PostgreSQL behind it.
 
-Работаю так: фиксирую объём и цену после уточнения задачи, показываю прогресс каждые 1–2 дня,
-сдаю с деплоем, README и `.env.example`. Гарантия 14 дней на свои ошибки.
+Open to freelance and remote work, UTC+7.
+Selected work: [SolV](https://solv-taupe.vercel.app) (Solana dApp with an Anchor program and CI),
+[Runforge](https://runforge-ochre.vercel.app) (React dashboard, 6 integration tests),
+[Cllario](https://cllario-front.vercel.app) (Next.js + Express + Prisma + JWT),
+[DashLyt](https://dashlyt-frontend.vercel.app) (team analytics, I was team lead).
 
-Пишите в Telegram — отвечаю в течение дня.
+I estimate a task only after reading it, ship a working version every 1–2 days,
+and hand over the deploy, README and `.env.example` — not just a zip file.
 
 </details>
